@@ -7,7 +7,7 @@
 | Bills | [Bills 实验](notebooks/bills_llmbertopic_k24.ipynb) | 24 | 200 |
 | Wiki | [Wiki 实验](notebooks/wiki_llmbertopic_k22.ipynb) | 22 | 100 |
 
-两个实验使用 `text-embedding-3-small` 生成嵌入，以 `gpt-5.1` 生成主题名称和描述。Leiden 使用种子 `42`，并搜索最接近目标簇数的分辨率。
+两个实验使用 `text-embedding-3-small` 生成嵌入，以 `gpt-6-luna` 生成主题名称和描述。Leiden 使用种子 `42`，并搜索最接近目标簇数的分辨率。
 
 ## 安装
 
@@ -38,7 +38,7 @@ Copy-Item .env.example .env
 
 ## 原实验结果
 
-下表摘录自原 notebook 的保存输出。复跑时，数据版本和模型响应可能影响结果。
+下表摘录自历史实验输出。Wiki 的 Coherence 和 Topic Diversity 取自较早一次运行。复跑时，数据版本和模型响应可能影响结果。
 
 | 实验 | 实际簇数 | Leiden resolution | Coherence (c_v) | Topic Diversity | Purity (P1) | ARI | NMI |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
